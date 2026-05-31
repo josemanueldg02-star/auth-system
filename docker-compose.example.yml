@@ -1,0 +1,9 @@
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: PON_TU_USUARIO_AQUI
+      POSTGRES_PASSWORD: PON_TU_PASSWORD_AQUI
+      POSTGRES_DB: auth_db
+    ports:
+      - "5433:5432"
